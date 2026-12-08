@@ -1,6 +1,6 @@
 {
-  "version": "0.1.9",
-  "patchUrl": "https://github.com/Vladimir-Vestnik/cristall-installer/releases/download/v0.1.9/Cristall-ElectronBuilder-Setup-0.1.9.exe",
-  "sha256": "bcb4c0c1a31f6ea138a6622310687281b24217a06fe85c074a9a31c0667f9d39",
-  "notes": "Версия 0.1.9"
+  "version": "0.1.10",
+  "patchUrl": "https://github.com/Vladimir-Vestnik/cristall-installer/releases/download/v0.1.10/Cristall-ElectronBuilder-Setup-0.1.10.exe",
+  "sha256": "c8467da2628f23f5cfaba61233cfac1ee2fd9554ea026970fc90884ab576d13e",
+  "notes": "Версия 0.1.10"
 }
